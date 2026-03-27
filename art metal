@@ -1,0 +1,136 @@
+Albert Vukaj, [3/27/2026 10:28 PM]
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ART Metal - Portat dhe Kangjellat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8f8f8;
+        }
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        nav {
+            text-align: center;
+            margin-top: 10px;
+        }
+        nav a {
+            margin: 0 10px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .product {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .product:hover {
+            transform: translateY(-5px);
+        }
+        .product img {
+            width: 100%;
+            display: block;
+        }
+        .product button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            background-color: #ff5e00;
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .product button:hover {
+            background-color: #e65500;
+        }
+        footer {
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+        .socials a {
+            margin: 0 10px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ART Metal</h1>
+    <nav>
+        <a href="#portat">Portat</a>
+        <a href="#kangjellat">Kangjellat</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+</header>
+
+<section class="gallery" id="portat">
+    <!-- Shembull Produkti -->
+    <div class="product">
+        <img src="porta1.jpg" alt="Portë Moderne">
+        <button onclick="window.location.href='https://wa.me/355692316425'">Porositi në WhatsApp</button>
+    </div>
+    <div class="product">
+        <img src="porta2.jpg" alt="Portë Elegante">
+        <button onclick="window.location.href='https://wa.me/355692316425'">Porositi në WhatsApp</button>
+    </div>
+    <div class="product">
+        <img src="porta3.jpg" alt="Portë Metalike">
+        <button onclick="window.location.href='https://wa.me/355692316425'">Porositi në WhatsApp</button>
+    </div>
+</section>
+
+<section class="gallery" id="kangjellat">
+    <div class="product">
+        <img src="kangjelle1.jpg" alt="Kangjellë Moderne">
+        <button onclick="window.location.href='https://wa.me/355692316425'">Porositi në WhatsApp</button>
+    </div>
+    <div class="product">
+        <img src="kangjelle2.jpg" alt="Kangjellë Elegante">
+        <button onclick="window.location.href='https://wa.me/355692316425'">Porositi në WhatsApp</button>
+    </div>
+</section>
+
+<footer id="kontakt">
+    <p>Na ndiqni në rrjetet sociale:</p>
+    <div class="socials">
+        <a href="https://www.facebook.com/share/1FSLrpoEqr/?mibextid=wwXIfr" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/_artmetal.gv?igsh=MW9vMW9pb3k1dGFrdA%3D%3D&utm_source=qr" target="_blank">Instagram</a>
+        <a href="https://www.tiktok.com/@_artmetal.gv?_r=1&_t=ZS-951PZLyrh2q" target="_blank">TikTok</a>
+    </div>
+    <p>📞 <a href="https://wa.me/355692316425" style="color:#ff5e00;">+355 69 231 6425</a></p>
+
+Albert Vukaj, [3/27/2026 10:28 PM]
+<p>&copy; 2026 ART Metal</p>
+</footer>
+
+</body>
+</html>
